@@ -24,7 +24,7 @@ internal sealed class Plugin : BaseUnityPlugin
     {
         SmoothingEnabled = Config.Bind(
             SectionSmoothing, "Enabled", true,
-            "Master switch. When off, the daylight cycle keeps its stock once-per-second lighting update."
+            "Master switch. When off, the daylight cycle keeps its stock throttled (10–30 Hz) lighting update."
         );
 
         SmoothingMinTimeFactor = Config.Bind(

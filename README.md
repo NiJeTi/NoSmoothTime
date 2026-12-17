@@ -5,7 +5,7 @@ It smooths out the global lighting and can skip through the long night hours.
 
 ## Smoothing
 
-Global lighting is updated on a per-frame basis rather than on a per-second one, thus eliminating visible light and shadow nudges.
+Global lighting is updated on a per-frame basis rather than at the stock 10–30 Hz rate, thus eliminating visible light and shadow nudges.
 
 ### Disabled (Vanilla)
 ![Disabled](./assets/disabled.webp)
